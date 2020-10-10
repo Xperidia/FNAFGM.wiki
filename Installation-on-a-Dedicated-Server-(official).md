@@ -20,4 +20,6 @@ Please note that some maps on the Steam Workshop may require CSS or other Source
 
 If your server is new and/or dedicated for the gamemode and doesn't have it's own Workshop collection. You can use directly the "[Five Nights at Freddy's Gamemode Collection](https://steamcommunity.com/workshop/filedetails/?id=444234589)" with `+host_workshop_collection 444234589`.
 
+Do not forget to mount [Counter Strike: Source](https://store.steampowered.com/app/240/) to your dedicated server: https://wiki.facepunch.com/gmod/Mounting_Content_on_a_Dedicated_Server
+
 When you're ready you can just start your server with `+gamemode fnafgm` and `+map freddys`.
