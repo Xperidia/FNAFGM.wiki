@@ -22,4 +22,6 @@ If your server is new and/or dedicated for the gamemode and doesn't have it's ow
 
 Do not forget to mount [Counter Strike: Source](https://store.steampowered.com/app/240/) to your dedicated server: https://wiki.facepunch.com/gmod/Mounting_Content_on_a_Dedicated_Server
 
-When you're ready you can just start your server with `+gamemode fnafgm` and `+map freddys`. You can also check out [how to customize stuff here](Customise-the-gamemode).
+When you're ready you can just start your server with `+gamemode fnafgm` and `+map freddys`.
+
+You can also check out [how to customize stuff here](Customise-the-gamemode).
