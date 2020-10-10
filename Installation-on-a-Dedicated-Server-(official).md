@@ -6,7 +6,7 @@ You can find the complete guide on Garry's Mod Wiki: https://wiki.facepunch.com/
 
 There are multiple ways to use and install the gamemode on your dedicated server:
 1. The **easiest** and **recommended** way to use and install the gamemode on your dedicated server is with the [Steam Workshop](#steam-workshop).
-2. [Clone the Git repository](Installation-from-Git). This is intended for **developers only**.
+2. Clone the Git repository. This is intended for **developers only**.
 3. Using source code archive (zip/tar.gz). This is not recommended.
 
 
